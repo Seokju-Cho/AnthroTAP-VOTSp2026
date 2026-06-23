@@ -1,0 +1,26 @@
+# External code fetched by scripts/setup.sh
+/AnthroTAP/
+
+# Model checkpoints (large; download separately)
+*.ckpt
+*.npz
+
+# VOT workspace: downloaded dataset + results + analysis (large)
+/workspace/
+
+# Visualization outputs (the viz/ directory holds the scripts and is tracked)
+/viz_out/
+/viz_compare_out/
+
+# Submission archives
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Editor / OS
+.DS_Store
+*.swp

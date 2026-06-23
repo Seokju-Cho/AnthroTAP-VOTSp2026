@@ -1,0 +1,20 @@
+# Inference + evaluation dependencies for the AnthroTAP VOTSp2026 trackers.
+# Versions are the ones this repo was validated with (Python 3.11).
+#
+# Install torch/torchvision matching your CUDA (the wrappers REQUIRE a CUDA GPU).
+# The +cu121 build was used here:
+#   pip install torch==2.3.0 torchvision==0.18.0 --index-url https://download.pytorch.org/whl/cu121
+torch==2.3.0
+torchvision==0.18.0
+
+# VOT toolkit (workspace init, evaluate, analysis, pack) and its TraX backend.
+vot-toolkit==0.8.1
+
+# Used by the tracker wrappers and the AnthroTAP model code.
+einops==0.8.2
+mediapy==1.2.6
+opencv-python==4.13.0.92
+numpy==2.4.4
+
+# gdown is only needed to download the Anthro-LocoTrack checkpoint from Drive.
+gdown
